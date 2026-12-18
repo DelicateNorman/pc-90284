@@ -1,0 +1,14 @@
+No platform checking program. Optional diagnostics only.
+
+$ python3 -B submission/check.py
+Both lenses, weighted moment and component signs verified
+Chain rule, slope and product identities verified
+1 [3832, 71652, 294426, 535059, 497988, 233280, 43740]
+2 [972, 5670, 12663, 13491, 6897, 1363]
+3 [486, 1458, 1467, 528, 31]
+4 [3402, 20736, 53703, 77076, 66393, 34373, 9916, 1232]
+
+$ python3 -B submission/audit.py
+l = 1/10 degree 33, squarefree, physical count = 25
+l = 1/2 degree 33, squarefree, physical count = 25
+l = 2/3 degree 33, squarefree, physical count = 17
